@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F2EFEA">
+  <meta name="description" content="Palmo is a Miami web design studio. We design new websites, refresh existing sites, and build landing pages for businesses.">
+  <title>Palmo — Website Design in Miami</title>
+
+  <!-- Square Deco P favicon with a solid background for light and dark tabs. -->
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="quote.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Palmo home">
+      <svg viewBox="0 0 64 64" aria-hidden="true">
+        <g fill="none" stroke="currentColor" stroke-width="6">
+          <path d="M13 32V9h28a15 15 0 0 1 0 30H30v16H19"/>
+          <path d="M8 55V43h8v-9h8V20h17a4 4 0 0 1 0 8H30"/>
+        </g>
+      </svg>
+      Palmo
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a class="nav-quote" href="#contact">Request a quote <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="headline">
+      <div class="hero-copy">
+        <h1 id="headline">Websites for <em>your business.</em></h1>
+        <p>Palmo designs and builds websites that help customers understand what you offer and get in touch.</p>
+        <a class="button" href="#contact">Tell us about your project <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-visual">
+        <img class="hero-photo" src="assets/team.webp" width="1200" height="1800"
+             alt="A team working together around a table" fetchpriority="high">
+      </div>
+    </section>
+
+    <section class="section" id="services" aria-labelledby="services-title">
+      <h2 id="services-title">Website design and development.</h2>
+      <div class="cards">
+        <article>
+          <h3>New websites</h3>
+          <p>Give your business a home online where customers can see what you do, find the details they need, and reach you.</p>
+        </article>
+        <article>
+          <h3>Website redesigns</h3>
+          <p>Update a site that’s outgrown its design or content. Make information easier to find on phones and desktops.</p>
+        </article>
+        <article>
+          <h3>Landing pages</h3>
+          <p>Launch a focused page for a new service, product, or campaign with a clear next step for visitors.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About Palmo</h2>
+      <p>Palmo is a web design studio in Miami. We’re also exploring software products of our own. One idea is a tool that helps groups plan trips, from picking dates to sharing an itinerary.</p>
+    </section>
+
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact-copy">
+        <h2 id="contact-title">Request a quote.</h2>
+        <p>Tell us about your business and what you’d like your website to help customers do.</p>
+      </div>
+      <form class="quote-form" id="quote-form" data-recipient="erielcabrera1234@gmail.  com">
+        <div class="form-row">
+          <label>Your name <input name="name" autocomplete="name" required></label>
+          <label>Email <input name="email" type="email" autocomplete="email" required></label>
+        </div>
+        <label>Subject <input name="subject" maxlength="120"></label>
+        <label>Project details <textarea name="message" rows="5" required></textarea></label>
+        <button class="button" type="submit" disabled>Open email draft <span aria-hidden="true">↗</span></button>
+        <noscript><p>Enable JavaScript to open an email draft from this form.</p></noscript>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <strong>Palmo Software</strong>
+    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+  </footer>
+</body>
+</html>
